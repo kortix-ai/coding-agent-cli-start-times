@@ -1,0 +1,6 @@
+harness	install_ms	first_start_ms	warm_start_ms	version
+node+npm (apt)	70205	-	-	v20.19.2
+Claude Code	18810	119	14	2.1.336 (Claude Code)
+Codex CLI	8926	230	162	codex-cli 0.174.0
+Gemini CLI	3382	4127	4256	0.72.0
+Qwen Code	8861	212	149	0.29.4
